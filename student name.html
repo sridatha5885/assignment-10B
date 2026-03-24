@@ -1,0 +1,19 @@
+
+<html ng-app="">
+<head>
+  <title>Student Greeting</title>
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+<body>
+
+  <h2>Student Greeting</h2>
+
+  <!-- Input field for student's name -->
+  <label>Enter your name:</label>
+  <input type="text" ng-model="studentName" placeholder="Student Name">
+
+  <!-- Greeting message using AngularJS expression -->
+  <h3>Hello, {{ studentName }}!</h3>
+
+</body>
+</html>
